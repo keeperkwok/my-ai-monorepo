@@ -1,0 +1,8 @@
+{
+  "name": "my-ai-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
